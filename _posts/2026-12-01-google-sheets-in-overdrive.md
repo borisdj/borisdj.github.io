@@ -34,4 +34,6 @@ Firstly, when compared with Excel (from Microsoft) we can shortly list pros and 
 --Scalability limits for large data  
   (10 million cells limit per sheet, but slow with more then 100 000 rows, 10-20 columns.  
 --Privacy issue - mostly fixed with 2FA (2-Factor-Authentification) login.
+
+** Work still in Progress...
   
